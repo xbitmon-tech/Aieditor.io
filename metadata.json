@@ -1,0 +1,5 @@
+{
+  "name": "MangaFlow AI Editor",
+  "description": "Automated manga recap video generator. Aligns narration audio with panel images using semantic analysis to create professional-grade timeline sequences.",
+  "requestFramePermissions": []
+}
